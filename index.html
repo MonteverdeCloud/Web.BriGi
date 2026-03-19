@@ -122,12 +122,14 @@
                 <div
                     class="bg-surface-container-low border border-outline-variant/20 py-3 px-3 sm:px-5 rounded-2xl shadow-lg flex gap-2 sm:gap-4 justify-center items-center w-full">
                     <div class="flex flex-col items-center">
-                        <span id="bri-years" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">3</span>
+                        <span id="bri-years"
+                            class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">3</span>
                         <span
                             class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Años</span>
                     </div>
                     <div class="flex flex-col items-center">
-                        <span id="bri-months" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">23</span>
+                        <span id="bri-months"
+                            class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">23</span>
                         <span
                             class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Meses</span>
                     </div>
@@ -139,12 +141,14 @@
                 <div
                     class="bg-surface-container-highest border border-outline-variant/30 py-3 px-3 sm:px-5 rounded-2xl shadow-xl flex gap-2 sm:gap-4 justify-center items-center w-full">
                     <div class="flex flex-col items-center">
-                        <span id="gi-years" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">4</span>
+                        <span id="gi-years"
+                            class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">4</span>
                         <span
                             class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Años</span>
                     </div>
                     <div class="flex flex-col items-center">
-                        <span id="gi-months" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">11</span>
+                        <span id="gi-months"
+                            class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">11</span>
                         <span
                             class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Meses</span>
                     </div>
@@ -155,7 +159,7 @@
         <!-- Anniversary Progress -->
         <section
             class="bg-surface-container-high/50 border border-outline-variant/10 rounded-xl p-4 sm:p-5 relative overflow-hidden backdrop-blur-sm">
-            <!-- Main Counter -->
+            <!-- Reloj -->
             <div class="text-center">
                 <div class="flex flex-col items-center gap-1">
                     <div class="flex items-baseline gap-2">
@@ -166,48 +170,55 @@
                     </div>
                     <div class="flex gap-3 sm:gap-4 mt-1 sm:mt-2">
                         <div class="flex flex-col items-center">
-                            <span id="counter-hours" class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
+                            <span id="counter-hours"
+                                class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
                             <span
                                 class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">horas</span>
                         </div>
                         <div class="text-outline-variant font-light text-xl pt-1 opacity-50">:</div>
                         <div class="flex flex-col items-center">
-                            <span id="counter-minutes" class="font-body text-xl sm:text-2xl font-medium text-primary">08</span>
+                            <span id="counter-minutes"
+                                class="font-body text-xl sm:text-2xl font-medium text-primary">08</span>
                             <span
                                 class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">min</span>
                         </div>
                         <div class="text-outline-variant font-light text-xl pt-1 opacity-50">:</div>
                         <div class="flex flex-col items-center">
-                            <span id="counter-seconds" class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
+                            <span id="counter-seconds"
+                                class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
                             <span
                                 class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">seg</span>
                         </div>
                     </div>
                 </div>
             </div>
+            <!--Reloj-->
 
             <br />
 
+            <!--Boda-->
             <div class="flex justify-between items-center relative z-10 gap-2 sm:gap-4">
                 <div class="text-center shrink-0">
-                    <div class="font-headline text-sm sm:text-base italic text-on-surface leading-tight">Bodas de lino
+                    <div id="boda-current-name" class="font-headline text-sm sm:text-base italic text-on-surface leading-tight cursor-pointer hover:underline truncate max-w-[90px] sm:max-w-[130px]" title="Ver detalles">
+                        Bodas de lino
                     </div>
                 </div>
                 <!-- Progress Line -->
-                <div class="flex-1 min-w-[30px] h-[3px] bg-outline-variant/20 relative">
-                    <div
-                        class="absolute left-0 top-0 h-full w-2/3 bg-gradient-to-r from-primary to-primary-container rounded-full">
+                <div class="flex-1 min-w-[30px] h-[3px] bg-outline-variant/20 relative rounded-full">
+                    <div id="boda-progress-fill"
+                        class="absolute left-0 top-0 h-full w-0 bg-gradient-to-r from-primary to-primary-container rounded-full transition-all duration-1000">
                     </div>
-                    <div
-                        class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-primary-container ring-4 ring-primary-container/30">
+                    <div id="boda-progress-dot"
+                        class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-primary-container ring-4 ring-primary-container/30 transition-all duration-1000" style="left: 0%">
                     </div>
                 </div>
                 <div class="text-center shrink-0">
-                    <div class="font-headline text-sm sm:text-base italic text-on-surface-variant/40 leading-tight">
+                    <div id="boda-next-name" class="font-headline text-sm sm:text-base italic text-on-surface-variant/70 leading-tight cursor-pointer hover:text-on-surface-variant hover:underline truncate max-w-[90px] sm:max-w-[130px]" title="Ver detalles">
                         Bodas de madera
                     </div>
                 </div>
             </div>
+            <!--Boda-->
         </section>
 
         <!-- Bible Verse -->
@@ -246,6 +257,23 @@
             </div>
         </section>
     </main>
+
+    <!-- Modal Boda -->
+    <div id="boda-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0">
+        <div class="bg-surface-container border border-outline-variant/20 rounded-2xl p-6 max-w-sm w-full shadow-2xl relative transform transition-transform duration-300 scale-95" id="boda-modal-content">
+            <button onclick="closeBodaModal()" class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="text-center mb-4 mt-2">
+                <span class="material-symbols-outlined text-primary text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                <h3 id="boda-modal-title" class="font-headline text-2xl text-primary italic">Nombre</h3>
+                <span id="boda-modal-years" class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant block mt-1">0 años</span>
+            </div>
+            <p id="boda-modal-desc" class="font-body text-sm text-on-surface/80 leading-relaxed text-center">
+                Descripción
+            </p>
+        </div>
+    </div>
 
     <!-- Script de lógica de deslizamiento -->
     <script>
@@ -363,10 +391,41 @@
         // ===== LÓGICA DE CÁLCULO DE TIEMPO =====
         async function loadStats() {
             try {
-                // Fetch de brigi.json
-                const response = await fetch('data/brigi.json');
-                const data = await response.json();
+                // Fetch de brigi.json y bodas.json
+                const [resBrigi, resBodas] = await Promise.all([
+                    fetch('data/brigi.json'),
+                    fetch('data/bodas.json')
+                ]);
+                const data = await resBrigi.json();
+                const dataBodas = await resBodas.json();
+                
                 const marriageDate = new Date(data.matrimonio);
+                const bodasList = dataBodas.bodas;
+
+                // Funciones del Modal Globales
+                window.openBodaModal = function(years) {
+                    const boda = bodasList.find(b => b.años === years);
+                    if (!boda) return;
+                    document.getElementById('boda-modal-title').textContent = boda.nombre;
+                    document.getElementById('boda-modal-years').textContent = boda.años + (boda.años === 1 ? ' año' : ' años');
+                    document.getElementById('boda-modal-desc').textContent = boda.descripcion;
+                    
+                    const modal = document.getElementById('boda-modal');
+                    const content = document.getElementById('boda-modal-content');
+                    modal.classList.remove('hidden');
+                    // Reflow
+                    void modal.offsetWidth;
+                    modal.classList.remove('opacity-0');
+                    content.classList.remove('scale-95');
+                };
+
+                window.closeBodaModal = function() {
+                    const modal = document.getElementById('boda-modal');
+                    const content = document.getElementById('boda-modal-content');
+                    modal.classList.add('opacity-0');
+                    content.classList.add('scale-95');
+                    setTimeout(() => modal.classList.add('hidden'), 300);
+                };
 
                 function updateCounter() {
                     const now = new Date();
@@ -416,6 +475,53 @@
                     document.getElementById('counter-hours').textContent = String(hours).padStart(2, '0');
                     document.getElementById('counter-minutes').textContent = String(minutes).padStart(2, '0');
                     document.getElementById('counter-seconds').textContent = String(seconds).padStart(2, '0');
+
+                    // Lógica de Bodas (Progreso e Interfaz)
+                    const currentYearIndex = years;
+                    const nextYearIndex = years + 1;
+
+                    const bodaCurrent = bodasList.find(b => b.años === currentYearIndex);
+                    const bodaNext = bodasList.find(b => b.años === nextYearIndex);
+
+                    const elCurrent = document.getElementById('boda-current-name');
+                    if (bodaCurrent) {
+                        elCurrent.textContent = bodaCurrent.nombre;
+                        elCurrent.onclick = () => window.openBodaModal(currentYearIndex);
+                    } else {
+                        elCurrent.textContent = 'Matrimonio';
+                        elCurrent.onclick = null;
+                        elCurrent.classList.remove('cursor-pointer', 'hover:underline');
+                    }
+
+                    const elNext = document.getElementById('boda-next-name');
+                    if (bodaNext) {
+                        elNext.textContent = bodaNext.nombre;
+                        elNext.onclick = () => window.openBodaModal(nextYearIndex);
+                    } else {
+                        elNext.textContent = 'Amor Infinito';
+                        elNext.onclick = null;
+                        elNext.classList.remove('cursor-pointer', 'hover:underline');
+                    }
+
+                    // Porcentaje de la barra de progreso
+                    const lastAnniDate = new Date(marriageDate);
+                    lastAnniDate.setFullYear(marriageDate.getFullYear() + years);
+                    
+                    const nextAnniDate = new Date(marriageDate);
+                    nextAnniDate.setFullYear(marriageDate.getFullYear() + years + 1);
+                    
+                    const totalAnniMs = nextAnniDate - lastAnniDate;
+                    const passedAnniMs = now - lastAnniDate;
+                    let percentage = (passedAnniMs / totalAnniMs) * 100;
+                    if (percentage < 0) percentage = 0;
+                    if (percentage > 100) percentage = 100;
+
+                    const fillEl = document.getElementById('boda-progress-fill');
+                    const dotEl = document.getElementById('boda-progress-dot');
+                    if (fillEl && dotEl) {
+                        fillEl.style.width = percentage + '%';
+                        dotEl.style.left = percentage + '%';
+                    }
                 }
 
                 // Iniciar la primera vez inmediatamente
@@ -426,7 +532,7 @@
                 console.error('Error al cargar datos del matrimonio:', error);
             }
         }
-        
+
         loadStats();
     </script>
 
