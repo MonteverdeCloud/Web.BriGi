@@ -137,7 +137,7 @@
             </div>
             <!-- Gi's Card -->
             <div class="flex flex-col gap-1 flex-1 max-w-[150px]">
-                <span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant ml-1">Gi</span>
+                <span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant ml-1">Nina</span>
                 <div
                     class="bg-surface-container-highest border border-outline-variant/30 py-3 px-3 sm:px-5 rounded-2xl shadow-xl flex gap-2 sm:gap-4 justify-center items-center w-full">
                     <div class="flex flex-col items-center">
@@ -199,7 +199,9 @@
             <!--Boda-->
             <div class="flex justify-between items-center relative z-10 gap-2 sm:gap-4">
                 <div class="text-center shrink-0">
-                    <div id="boda-current-name" class="font-headline text-sm sm:text-base italic text-on-surface leading-tight cursor-pointer hover:underline truncate max-w-[90px] sm:max-w-[130px]" title="Ver detalles">
+                    <div id="boda-current-name"
+                        class="font-headline text-sm sm:text-base italic text-on-surface leading-tight cursor-pointer hover:underline truncate max-w-[90px] sm:max-w-[130px]"
+                        title="Ver detalles">
                         Bodas de lino
                     </div>
                 </div>
@@ -209,11 +211,14 @@
                         class="absolute left-0 top-0 h-full w-0 bg-gradient-to-r from-primary to-primary-container rounded-full transition-all duration-1000">
                     </div>
                     <div id="boda-progress-dot"
-                        class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-primary-container ring-4 ring-primary-container/30 transition-all duration-1000" style="left: 0%">
+                        class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-primary-container ring-4 ring-primary-container/30 transition-all duration-1000"
+                        style="left: 0%">
                     </div>
                 </div>
                 <div class="text-center shrink-0">
-                    <div id="boda-next-name" class="font-headline text-sm sm:text-base italic text-on-surface-variant/70 leading-tight cursor-pointer hover:text-on-surface-variant hover:underline truncate max-w-[90px] sm:max-w-[130px]" title="Ver detalles">
+                    <div id="boda-next-name"
+                        class="font-headline text-sm sm:text-base italic text-on-surface-variant/70 leading-tight cursor-pointer hover:text-on-surface-variant hover:underline truncate max-w-[90px] sm:max-w-[130px]"
+                        title="Ver detalles">
                         Bodas de madera
                     </div>
                 </div>
@@ -225,11 +230,13 @@
         <section class="flex-1 flex flex-col justify-center items-center text-center px-2 sm:px-4">
             <span class="material-symbols-outlined text-primary mb-2 sm:mb-4 block scale-110"
                 style="font-variation-settings: 'FILL' 1;">format_quote</span>
-            <blockquote class="font-headline text-xl sm:text-2xl italic text-on-surface leading-relaxed">
+            <blockquote id="bible-verse-text" onclick="if(window.openBibleModal) window.openBibleModal()"
+                title="Leer versículo completo"
+                class="font-headline text-xl sm:text-2xl italic text-on-surface leading-relaxed transition-opacity duration-300 line-clamp-3 cursor-pointer hover:opacity-80">
                 "El amor es paciente, es bondadoso. El amor no es envidioso ni jactancioso ni orgulloso."
             </blockquote>
-            <cite
-                class="block mt-6 font-label text-[10px] uppercase tracking-[0.3em] text-primary not-italic font-bold">1
+            <cite id="bible-verse-book"
+                class="block mt-6 font-label text-[10px] uppercase tracking-[0.3em] text-primary not-italic font-bold transition-opacity duration-300">1
                 Corinthians 13:4-7</cite>
         </section>
 
@@ -259,18 +266,45 @@
     </main>
 
     <!-- Modal Boda -->
-    <div id="boda-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0">
-        <div class="bg-surface-container border border-outline-variant/20 rounded-2xl p-6 max-w-sm w-full shadow-2xl relative transform transition-transform duration-300 scale-95" id="boda-modal-content">
-            <button onclick="closeBodaModal()" class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface">
+    <div id="boda-modal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0">
+        <div class="bg-surface-container border border-outline-variant/20 rounded-2xl p-6 max-w-sm w-full shadow-2xl relative transform transition-transform duration-300 scale-95"
+            id="boda-modal-content">
+            <button onclick="closeBodaModal()"
+                class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface">
                 <span class="material-symbols-outlined">close</span>
             </button>
             <div class="text-center mb-4 mt-2">
-                <span class="material-symbols-outlined text-primary text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                <span class="material-symbols-outlined text-primary text-4xl mb-2"
+                    style="font-variation-settings: 'FILL' 1;">favorite</span>
                 <h3 id="boda-modal-title" class="font-headline text-2xl text-primary italic">Nombre</h3>
-                <span id="boda-modal-years" class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant block mt-1">0 años</span>
+                <span id="boda-modal-years"
+                    class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant block mt-1">0
+                    años</span>
             </div>
             <p id="boda-modal-desc" class="font-body text-sm text-on-surface/80 leading-relaxed text-center">
                 Descripción
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal Biblia -->
+    <div id="bible-modal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0">
+        <div class="bg-surface-container border border-outline-variant/20 rounded-2xl p-6 max-w-[85vw] sm:max-w-sm w-full shadow-2xl relative transform transition-transform duration-300 scale-95"
+            id="bible-modal-content">
+            <button onclick="closeBibleModal()"
+                class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface p-1">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="text-center mb-4 mt-2">
+                <span class="material-symbols-outlined text-primary text-4xl mb-2"
+                    style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+                <h3 id="bible-modal-title" class="font-headline text-lg sm:text-xl text-primary italic">Libro</h3>
+            </div>
+            <p id="bible-modal-desc"
+                class="font-headline text-xl sm:text-2xl italic text-on-surface leading-relaxed text-center">
+                "Versículo"
             </p>
         </div>
     </div>
@@ -391,25 +425,67 @@
         // ===== LÓGICA DE CÁLCULO DE TIEMPO =====
         async function loadStats() {
             try {
-                // Fetch de brigi.json y bodas.json
-                const [resBrigi, resBodas] = await Promise.all([
+                // Fetch de brigi.json, bodas.json y biblia.json
+                const [resBrigi, resBodas, resBiblia] = await Promise.all([
                     fetch('data/brigi.json'),
-                    fetch('data/bodas.json')
+                    fetch('data/bodas.json'),
+                    fetch('data/biblia.json')
                 ]);
                 const data = await resBrigi.json();
                 const dataBodas = await resBodas.json();
-                
+                const dataBiblia = await resBiblia.json();
+
                 const marriageDate = new Date(data.matrimonio);
                 const bodasList = dataBodas.bodas;
+                const versiculosList = dataBiblia.versiculos;
+
+                // Cargar versículo de forma aleatoria
+                if (versiculosList && versiculosList.length > 0) {
+                    const randomVerse = versiculosList[Math.floor(Math.random() * versiculosList.length)];
+                    const verseEl = document.getElementById('bible-verse-text');
+                    const bookEl = document.getElementById('bible-verse-book');
+
+                    if (verseEl && bookEl) {
+                        // Animación suave de aparición y cambio de texto
+                        verseEl.style.opacity = 0;
+                        bookEl.style.opacity = 0;
+                        setTimeout(() => {
+                            verseEl.textContent = `"${randomVerse.versiculo}"`;
+                            bookEl.textContent = randomVerse.libro;
+                            verseEl.style.opacity = 1;
+                            bookEl.style.opacity = 1;
+                        }, 150);
+
+                        // Configura el funcionamiento del modal bíblico
+                        window.openBibleModal = function () {
+                            document.getElementById('bible-modal-desc').textContent = `"${randomVerse.versiculo}"`;
+                            document.getElementById('bible-modal-title').textContent = randomVerse.libro;
+                            const modal = document.getElementById('bible-modal');
+                            const content = document.getElementById('bible-modal-content');
+                            modal.classList.remove('hidden');
+                            void modal.offsetWidth;
+                            modal.classList.remove('opacity-0');
+                            content.classList.remove('scale-95');
+                        };
+
+                        window.closeBibleModal = function () {
+                            const modal = document.getElementById('bible-modal');
+                            const content = document.getElementById('bible-modal-content');
+                            modal.classList.add('opacity-0');
+                            content.classList.add('scale-95');
+                            setTimeout(() => modal.classList.add('hidden'), 300);
+                        };
+                    }
+                }
 
                 // Funciones del Modal Globales
-                window.openBodaModal = function(years) {
+                window.openBodaModal = function (years) {
                     const boda = bodasList.find(b => b.años === years);
                     if (!boda) return;
                     document.getElementById('boda-modal-title').textContent = boda.nombre;
                     document.getElementById('boda-modal-years').textContent = boda.años + (boda.años === 1 ? ' año' : ' años');
                     document.getElementById('boda-modal-desc').textContent = boda.descripcion;
-                    
+
                     const modal = document.getElementById('boda-modal');
                     const content = document.getElementById('boda-modal-content');
                     modal.classList.remove('hidden');
@@ -419,7 +495,7 @@
                     content.classList.remove('scale-95');
                 };
 
-                window.closeBodaModal = function() {
+                window.closeBodaModal = function () {
                     const modal = document.getElementById('boda-modal');
                     const content = document.getElementById('boda-modal-content');
                     modal.classList.add('opacity-0');
@@ -429,7 +505,7 @@
 
                 function updateCounter() {
                     const now = new Date();
-                    
+
                     let years = now.getFullYear() - marriageDate.getFullYear();
                     let months = now.getMonth() - marriageDate.getMonth();
                     let days = now.getDate() - marriageDate.getDate();
@@ -506,10 +582,10 @@
                     // Porcentaje de la barra de progreso
                     const lastAnniDate = new Date(marriageDate);
                     lastAnniDate.setFullYear(marriageDate.getFullYear() + years);
-                    
+
                     const nextAnniDate = new Date(marriageDate);
                     nextAnniDate.setFullYear(marriageDate.getFullYear() + years + 1);
-                    
+
                     const totalAnniMs = nextAnniDate - lastAnniDate;
                     const passedAnniMs = now - lastAnniDate;
                     let percentage = (passedAnniMs / totalAnniMs) * 100;
