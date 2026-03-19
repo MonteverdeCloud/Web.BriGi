@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BriGi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed": "#f7e0ae",
+                        "surface-container-lowest": "#1a1c1e",
+                        "tertiary-container": "#4a3c3c",
+                        "tertiary-fixed": "#ffdad9",
+                        "inverse-on-surface": "#1c1b1a",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#d4c2c2",
+                        "on-secondary-container": "#f4ddab",
+                        "surface-container-low": "#201e1e",
+                        "surface": "#1c1b1a",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e6e2df",
+                        "on-secondary": "#3a2f10",
+                        "on-tertiary-fixed": "#2d1415",
+                        "surface-container-high": "#2b2928",
+                        "primary-fixed": "#ffdad9",
+                        "on-secondary-fixed": "#251a00",
+                        "inverse-primary": "#7c5454",
+                        "surface-container-highest": "#363433",
+                        "outline": "#9c8e8d",
+                        "secondary-container": "#54451f",
+                        "on-error": "#690005",
+                        "on-primary-container": "#ffdad9",
+                        "surface-container": "#252322",
+                        "on-background": "#e6e2df",
+                        "on-surface": "#e6e2df",
+                        "on-primary": "#482728",
+                        "secondary": "#dac494",
+                        "outline-variant": "#504444",
+                        "primary-fixed-dim": "#eebaba",
+                        "on-primary-fixed": "#301314",
+                        "surface-variant": "#504444",
+                        "primary": "#eebaba",
+                        "surface-bright": "#3c3938",
+                        "secondary-fixed-dim": "#dac494",
+                        "on-secondary-fixed-variant": "#54451f",
+                        "on-tertiary-fixed-variant": "#5e3e3f",
+                        "tertiary-fixed-dim": "#e8bcbb",
+                        "primary-container": "#623d3d",
+                        "surface-dim": "#1c1b1a",
+                        "on-tertiary": "#46292a",
+                        "error-container": "#93000a",
+                        "surface-tint": "#eebaba",
+                        "on-tertiary-container": "#ffdad9",
+                        "on-primary-fixed-variant": "#623d3d",
+                        "background": "#1c1b1a",
+                        "on-surface": "#e6e2df",
+                        "tertiary": "#e8bcbb"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+
+        body {
+            background-color: #1c1b1a;
+            color: #e6e2df;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            touch-action: none;
+            /* Evita que la página rebote al deslizar verticalmente en móviles */
+        }
+    </style>
+</head>
+
+<body
+    class="font-body selection:bg-primary-container selection:text-on-primary-container bg-surface text-on-surface h-[100dvh] flex flex-col overflow-hidden">
+    <!-- TopAppBar -->
+    <header class="pt-6 sm:pt-8 pb-2 shrink-0">
+        <h1 class="text-center font-serif italic text-2xl text-primary tracking-tighter">BriGi</h1>
+    </header>
+    <main class="flex-1 px-5 sm:px-6 max-w-md mx-auto w-full flex flex-col gap-5 sm:gap-8 pb-4">
+        <!-- Couple Stats Section -->
+        <section class="flex justify-center items-end gap-2 sm:gap-3 relative">
+            <!-- Bri's Card -->
+            <div class="flex flex-col gap-1 flex-1 max-w-[150px]">
+                <span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant ml-1">Bri</span>
+                <div
+                    class="bg-surface-container-low border border-outline-variant/20 py-3 px-3 sm:px-5 rounded-2xl shadow-lg flex gap-2 sm:gap-4 justify-center items-center w-full">
+                    <div class="flex flex-col items-center">
+                        <span id="bri-years" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">3</span>
+                        <span
+                            class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Años</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span id="bri-months" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">23</span>
+                        <span
+                            class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Meses</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Gi's Card -->
+            <div class="flex flex-col gap-1 flex-1 max-w-[150px]">
+                <span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant ml-1">Gi</span>
+                <div
+                    class="bg-surface-container-highest border border-outline-variant/30 py-3 px-3 sm:px-5 rounded-2xl shadow-xl flex gap-2 sm:gap-4 justify-center items-center w-full">
+                    <div class="flex flex-col items-center">
+                        <span id="gi-years" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">4</span>
+                        <span
+                            class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Años</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span id="gi-months" class="font-headline text-2xl sm:text-3xl text-primary italic leading-none">11</span>
+                        <span
+                            class="font-label text-[8px] sm:text-[9px] uppercase tracking-widest text-on-surface-variant mt-1.5">Meses</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anniversary Progress -->
+        <section
+            class="bg-surface-container-high/50 border border-outline-variant/10 rounded-xl p-4 sm:p-5 relative overflow-hidden backdrop-blur-sm">
+            <!-- Main Counter -->
+            <div class="text-center">
+                <div class="flex flex-col items-center gap-1">
+                    <div class="flex items-baseline gap-2">
+                        <span id="counter-days"
+                            class="font-body text-4xl sm:text-5xl font-light tracking-tighter text-on-surface">29</span>
+                        <span
+                            class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-bold">días</span>
+                    </div>
+                    <div class="flex gap-3 sm:gap-4 mt-1 sm:mt-2">
+                        <div class="flex flex-col items-center">
+                            <span id="counter-hours" class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
+                            <span
+                                class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">horas</span>
+                        </div>
+                        <div class="text-outline-variant font-light text-xl pt-1 opacity-50">:</div>
+                        <div class="flex flex-col items-center">
+                            <span id="counter-minutes" class="font-body text-xl sm:text-2xl font-medium text-primary">08</span>
+                            <span
+                                class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">min</span>
+                        </div>
+                        <div class="text-outline-variant font-light text-xl pt-1 opacity-50">:</div>
+                        <div class="flex flex-col items-center">
+                            <span id="counter-seconds" class="font-body text-xl sm:text-2xl font-medium text-primary">10</span>
+                            <span
+                                class="font-label text-[8px] uppercase tracking-widest text-on-surface-variant">seg</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="flex justify-between items-center relative z-10 gap-2 sm:gap-4">
+                <div class="text-center shrink-0">
+                    <div class="font-headline text-sm sm:text-base italic text-on-surface leading-tight">Bodas de lino
+                    </div>
+                </div>
+                <!-- Progress Line -->
+                <div class="flex-1 min-w-[30px] h-[3px] bg-outline-variant/20 relative">
+                    <div
+                        class="absolute left-0 top-0 h-full w-2/3 bg-gradient-to-r from-primary to-primary-container rounded-full">
+                    </div>
+                    <div
+                        class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-primary-container ring-4 ring-primary-container/30">
+                    </div>
+                </div>
+                <div class="text-center shrink-0">
+                    <div class="font-headline text-sm sm:text-base italic text-on-surface-variant/40 leading-tight">
+                        Bodas de madera
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bible Verse -->
+        <section class="flex-1 flex flex-col justify-center items-center text-center px-2 sm:px-4">
+            <span class="material-symbols-outlined text-primary mb-2 sm:mb-4 block scale-110"
+                style="font-variation-settings: 'FILL' 1;">format_quote</span>
+            <blockquote class="font-headline text-xl sm:text-2xl italic text-on-surface leading-relaxed">
+                "El amor es paciente, es bondadoso. El amor no es envidioso ni jactancioso ni orgulloso."
+            </blockquote>
+            <cite
+                class="block mt-6 font-label text-[10px] uppercase tracking-[0.3em] text-primary not-italic font-bold">1
+                Corinthians 13:4-7</cite>
+        </section>
+
+        <!-- Slide to Unlock Component -->
+        <section class="shrink-0 mb-6 mt-2 select-none touch-none">
+            <div id="slide-container"
+                class="w-full h-14 bg-surface-container-highest/60 border border-outline-variant/20 rounded-full p-1.5 flex items-center relative overflow-hidden shadow-inner">
+                <!-- Capa de relleno que aparece mientras deslizas -->
+                <div id="slide-fill"
+                    class="absolute left-0 top-0 bottom-0 bg-primary/20 rounded-full w-0 pointer-events-none"></div>
+
+                <!-- Botón deslizable -->
+                <div id="slide-knob"
+                    class="h-11 w-11 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-[0_0_15px_rgba(238,186,186,0.3)] z-10 cursor-grab active:cursor-grabbing absolute left-[6px]"
+                    style="touch-action: none;">
+                    <span class="material-symbols-outlined text-on-primary pointer-events-none">double_arrow</span>
+                </div>
+
+                <!-- Texto explicativo -->
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <span id="slide-text"
+                        class="font-label text-[10px] sm:text-xs uppercase tracking-[0.2em] text-on-surface-variant opacity-60 transition-opacity duration-300">Desliza
+                        para desbloquear</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script de lógica de deslizamiento -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('slide-container');
+            const knob = document.getElementById('slide-knob');
+            const fill = document.getElementById('slide-fill');
+            const text = document.getElementById('slide-text');
+
+            let isDragging = false;
+            let startX = 0;
+            let currentX = 0;
+            const padding = 6;
+            let maxDrag = 0;
+
+            function updateMaxDrag() {
+                maxDrag = container.clientWidth - knob.clientWidth - (padding * 2);
+            }
+
+            // ===== EVENTOS DE MOUSE =====
+            knob.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                startX = e.pageX - currentX;
+                updateMaxDrag();
+
+                knob.style.transition = 'none';
+                fill.style.transition = 'none';
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (!isDragging) return;
+                currentX = e.pageX - startX;
+
+                if (currentX < 0) currentX = 0;
+                if (currentX > maxDrag) currentX = maxDrag;
+
+                const progress = currentX / maxDrag;
+                text.style.opacity = (0.6 - (progress * 0.6)).toString();
+
+                knob.style.transform = `translateX(${currentX}px)`;
+                fill.style.width = `${currentX + (knob.clientWidth / 2) + padding}px`;
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (!isDragging) return;
+                isDragging = false;
+                handleRelease();
+            });
+
+            // ===== EVENTOS TÁCTILES (Móviles) =====
+            knob.addEventListener('touchstart', (e) => {
+                isDragging = true;
+                startX = e.touches[0].pageX - currentX;
+                updateMaxDrag();
+
+                knob.style.transition = 'none';
+                fill.style.transition = 'none';
+            }, { passive: true });
+
+            document.addEventListener('touchmove', (e) => {
+                if (!isDragging) return;
+                currentX = e.touches[0].pageX - startX;
+
+                if (currentX < 0) currentX = 0;
+                if (currentX > maxDrag) currentX = maxDrag;
+
+                const progress = currentX / maxDrag;
+                text.style.opacity = (0.6 - (progress * 0.6)).toString();
+
+                knob.style.transform = `translateX(${currentX}px)`;
+                fill.style.width = `${currentX + (knob.clientWidth / 2) + padding}px`;
+            }, { passive: true });
+
+            document.addEventListener('touchend', () => {
+                if (!isDragging) return;
+                isDragging = false;
+                handleRelease();
+            });
+
+            // Función común al soltar el deslizador
+            function handleRelease() {
+                // Si se deslizó más del 85%, completarlo y redirigir
+                if (currentX > maxDrag * 0.85) {
+                    knob.style.transition = 'transform 0.3s ease-out';
+                    fill.style.transition = 'width 0.3s ease-out';
+                    knob.style.transform = `translateX(${maxDrag}px)`;
+                    fill.style.width = '100%';
+
+                    // Esperar la animación y redireccionar
+                    setTimeout(() => {
+                        window.location.href = 'App/Inicio/index.html';
+                    }, 400);
+                } else {
+                    // Si no avanzó lo suficiente, regresar con rebote elástico
+                    knob.style.transition = 'transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                    fill.style.transition = 'width 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                    knob.style.transform = 'translateX(0)';
+                    fill.style.width = '0';
+                    text.style.opacity = '0.6';
+                    currentX = 0;
+                }
+            }
+
+            // Actualizar medidas si la pantalla cambia de tamaño o rotación
+            window.addEventListener('resize', () => {
+                updateMaxDrag();
+                if (!isDragging && currentX > 0) {
+                    knob.style.transform = 'translateX(0)';
+                    fill.style.width = '0';
+                    currentX = 0;
+                }
+            });
+        });
+
+        // ===== LÓGICA DE CÁLCULO DE TIEMPO =====
+        async function loadStats() {
+            try {
+                // Fetch de brigi.json
+                const response = await fetch('data/brigi.json');
+                const data = await response.json();
+                const marriageDate = new Date(data.matrimonio);
+
+                function updateCounter() {
+                    const now = new Date();
+                    
+                    let years = now.getFullYear() - marriageDate.getFullYear();
+                    let months = now.getMonth() - marriageDate.getMonth();
+                    let days = now.getDate() - marriageDate.getDate();
+                    let hours = now.getHours() - marriageDate.getHours();
+                    let minutes = now.getMinutes() - marriageDate.getMinutes();
+                    let seconds = now.getSeconds() - marriageDate.getSeconds();
+
+                    // Ajustes de tiempo negativo para propagar acarreo (carry)
+                    if (seconds < 0) {
+                        seconds += 60;
+                        minutes--;
+                    }
+                    if (minutes < 0) {
+                        minutes += 60;
+                        hours--;
+                    }
+                    if (hours < 0) {
+                        hours += 24;
+                        days--;
+                    }
+                    if (days < 0) {
+                        const prevMonth = new Date(now.getFullYear(), now.getMonth(), 0);
+                        days += prevMonth.getDate();
+                        months--;
+                    }
+                    if (months < 0) {
+                        months += 12;
+                        years--;
+                    }
+
+                    // Estadísticas de Gi
+                    document.getElementById('gi-years').textContent = years;
+                    document.getElementById('gi-months').textContent = months;
+
+                    // Estadísticas de Bri (fija en 3 años, el resto suma a meses)
+                    let briYears = 3;
+                    let briMonths = ((years - 3) * 12) + months;
+                    document.getElementById('bri-years').textContent = briYears;
+                    document.getElementById('bri-months').textContent = briMonths;
+
+                    // Contador principal de días, horas, mins y segs
+                    document.getElementById('counter-days').textContent = days;
+                    document.getElementById('counter-hours').textContent = String(hours).padStart(2, '0');
+                    document.getElementById('counter-minutes').textContent = String(minutes).padStart(2, '0');
+                    document.getElementById('counter-seconds').textContent = String(seconds).padStart(2, '0');
+                }
+
+                // Iniciar la primera vez inmediatamente
+                updateCounter();
+                // Actualizar contadores cada 1 segundo exacto
+                setInterval(updateCounter, 1000);
+            } catch (error) {
+                console.error('Error al cargar datos del matrimonio:', error);
+            }
+        }
+        
+        loadStats();
+    </script>
+
+</body>
+
+</html>

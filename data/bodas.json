@@ -1,0 +1,129 @@
+{
+    "bodas": [
+        {
+            "nombre": "Bodas de Papel",
+            "años": 1,
+            "descripcion": "El primer aniversario, simboliza la fragilidad y frescura del primer año de matrimonio, como una hoja de papel en blanco por escribir."
+        },
+        {
+            "nombre": "Bodas de Algodón",
+            "años": 2,
+            "descripcion": "Representa la suavidad y flexibilidad que la pareja ha desarrollado, pero también la necesidad de cuidado como este delicado tejido."
+        },
+        {
+            "nombre": "Bodas de Trigo o Cuero",
+            "años": 3,
+            "descripcion": "Simboliza el sustento y la fortaleza que comienza a forjarse, como el trigo que da pan o el cuero que se vuelve resistente."
+        },
+        {
+            "nombre": "Bodas de Lino o Frutas",
+            "años": 4,
+            "descripcion": "Representa la frescura y los frutos de la relación, un tejido más resistente que el algodón pero que aún requiere cuidados."
+        },
+        {
+            "nombre": "Bodas de Madera",
+            "años": 5,
+            "descripcion": "Simboliza la solidez y el crecimiento, como un árbol que ha echado raíces y comienza a fortalecerse."
+        },
+        {
+            "nombre": "Bodas de Hierro",
+            "años": 6,
+            "descripcion": "Representa la dureza y resistencia que ha adquirido la relación, capaz de soportar las primeras tormentas."
+        },
+        {
+            "nombre": "Bodas de Lana o Cobre",
+            "años": 7,
+            "descripcion": "Simboliza el abrigo y la protección mutua, así como la maleabilidad que han desarrollado como pareja."
+        },
+        {
+            "nombre": "Bodas de Bronce",
+            "años": 8,
+            "descripcion": "Representa una aleación más fuerte, la combinación perfecta de dos personas que ahora son una sola unidad resistente."
+        },
+        {
+            "nombre": "Bodas de Cerámica o Barro",
+            "años": 9,
+            "descripcion": "Simboliza la fragilidad aparente pero también la belleza de lo que han construido juntos, pieza única e irrepetible."
+        },
+        {
+            "nombre": "Bodas de Aluminio o Hojalata",
+            "años": 10,
+            "descripcion": "Representa la flexibilidad y resistencia a la corrosión, una década de amor que brilla con luz propia."
+        },
+        {
+            "nombre": "Bodas de Acero",
+            "años": 11,
+            "descripcion": "Simboliza la máxima resistencia, una relación forjada en el fuego de las experiencias compartidas."
+        },
+        {
+            "nombre": "Bodas de Seda",
+            "años": 12,
+            "descripcion": "Representa la suavidad, el lujo y la fineza de una relación que ha alcanzado un nivel superior de comprensión."
+        },
+        {
+            "nombre": "Bodas de Encaje",
+            "años": 13,
+            "descripcion": "Simboliza la intrincada red de momentos y experiencias que han tejido juntos, delicada pero hermosa."
+        },
+        {
+            "nombre": "Bodas de Marfil",
+            "años": 14,
+            "descripcion": "Representa la dureza y la belleza atemporal, como este preciado material que perdura en el tiempo."
+        },
+        {
+            "nombre": "Bodas de Cristal",
+            "años": 15,
+            "descripcion": "Simboliza la claridad y transparencia alcanzada, aunque requiere cuidado pues es frágil como el cristal."
+        },
+        {
+            "nombre": "Bodas de Porcelana",
+            "años": 20,
+            "descripcion": "Representa la delicadeza, elegancia y valor de una relación refinada por dos décadas de amor."
+        },
+        {
+            "nombre": "Bodas de Plata",
+            "años": 25,
+            "descripcion": "Simboliza el brillo y la pureza de un cuarto de siglo juntos, uno de los aniversarios más celebrados."
+        },
+        {
+            "nombre": "Bodas de Perla",
+            "años": 30,
+            "descripcion": "Representa la belleza que nace de la paciencia, como la perla que se forma dentro de la ostra con el tiempo."
+        },
+        {
+            "nombre": "Bodas de Coral",
+            "años": 35,
+            "descripcion": "Simboliza la fuerza y la vida que continúa floreciendo, como los arrecifes de coral."
+        },
+        {
+            "nombre": "Bodas de Rubí",
+            "años": 40,
+            "descripcion": "Representa la pasión que perdura y el amor intenso que brilla como esta preciosa gema roja."
+        },
+        {
+            "nombre": "Bodas de Zafiro",
+            "años": 45,
+            "descripcion": "Simboliza la sabiduría, la lealtad y la profundidad del amor, como el cielo reflejado en esta gema azul."
+        },
+        {
+            "nombre": "Bodas de Oro",
+            "años": 50,
+            "descripcion": "Representa el máximo valor y la pureza de medio siglo de amor incondicional y compartido."
+        },
+        {
+            "nombre": "Bodas de Diamante",
+            "años": 60,
+            "descripcion": "Simboliza la indestructibilidad y el brillo eterno de un amor que ha superado todas las pruebas."
+        },
+        {
+            "nombre": "Bodas de Roble",
+            "años": 65,
+            "descripcion": "Representa la fortaleza y la nobleza de un amor que se mantiene firme como el roble centenario."
+        },
+        {
+            "nombre": "Bodas de Platino",
+            "años": 70,
+            "descripcion": "Simboliza la rareza y el valor excepcional de siete décadas de amor y compañerismo."
+        }
+    ]
+}

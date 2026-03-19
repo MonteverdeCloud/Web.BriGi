@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BriGi | Temporizador</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Temporizador</h1>
+        
+        <div class="input-group">
+            <label for="minutes">Minutos:</label>
+            <input type="number" id="minutes" min="0" value="0" placeholder="0">
+        </div>
+        
+        <div class="input-group">
+            <label for="seconds">Segundos:</label>
+            <input type="number" id="seconds" min="0" max="59" value="0" placeholder="0">
+        </div>
+        
+        <div class="display" id="timerDisplay">00:00</div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">Iniciar</button>
+            <button id="pauseBtn" class="btn btn-pause" disabled>Pausar</button>
+            <button id="resetBtn" class="btn btn-reset">Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
